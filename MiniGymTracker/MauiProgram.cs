@@ -19,6 +19,7 @@ public static class MauiProgram
         builder.Logging.AddDebug();
 #endif
 
+        builder.Services.AddSingleton<MiniGymTracker.Services.IDatabaseService, MiniGymTracker.Services.DatabaseService>();
         return builder.Build();
     }
 }

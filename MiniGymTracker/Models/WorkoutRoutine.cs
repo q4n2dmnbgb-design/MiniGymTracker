@@ -1,14 +1,13 @@
-namespace MiniGymTracker.Models;
 using SQLite;
+namespace MiniGymTracker.Models;
 
     [Table("WorkoutRoutines")]
 public class WorkoutRoutine:BaseEntity
 {
-        [PrimaryKey, AutoIncrement]
-        public int Id{get;set;}
+    public int UserId{get;set;}
     
-        public string WorkoutType{get;set;}
+    public string WorkoutType{get;set;}
     
-        public string WorkoutName{get;set;}
+    public string WorkoutName{get;set;}
 
 }

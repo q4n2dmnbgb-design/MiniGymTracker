@@ -1,11 +1,9 @@
-namespace MiniGymTracker.Models;
 using SQLite;
+namespace MiniGymTracker.Models;
 
 [Table("Exercises")]
-public class Exercise
+public class Exercise:BaseEntity
 {
-        [PrimaryKey, AutoIncrement]
-        public int Id{get;set;}
     
         public string Name{get;set;}
     
@@ -13,5 +11,4 @@ public class Exercise
     
         public double RecommendedRestTime{get;set;}
     
-        public string VideoInstructions{get;set;}
 }
